@@ -1,0 +1,106 @@
+content/site.ts
+  s_ceea65c0a22330::t_f3e56a63283ead 8-14,38,46
+  s_d4ae8401d916e3::t_3d60ce4c97b17b 39-40
+  s_d4ae8401d916e3::t_791d6c96738875 1,44-45
+  s_d4ae8401d916e3::t_48d4d8bf3998ba 6,17-20,22-24,27-34,43,48
+  s_5aa093456a0772::t_813fdda857b48f 41
+  s_d4ae8401d916e3::t_873e4a1972a00a 42
+lib/track.test.ts
+  s_2a6e87fe70814a::t_c30e15bba16d4f 1,34
+  s_d4ae8401d916e3::t_48d4d8bf3998ba 3-16,19-21,24-33
+  s_ceea65c0a22330::t_f3e56a63283ead 2,17-18,22-23
+app/layout.tsx
+  s_ceea65c0a22330::t_f3e56a63283ead 9,15-17
+  s_d4ae8401d916e3::t_48d4d8bf3998ba 2,6-7,10,20,24
+app/page.tsx
+  s_ceea65c0a22330::t_f3e56a63283ead 14,23,30,52,59
+  s_d4ae8401d916e3::t_3d60ce4c97b17b 46-47
+  s_d4ae8401d916e3::t_48d4d8bf3998ba 1-2,7-10,13,15,17-18,22,24-25,29,31-40,44-45,51,53-54,58,60-64
+  s_d4ae8401d916e3::t_aa36ebe1fee3b9 16
+components/shaders.ts
+  s_d4ae8401d916e3::t_791d6c96738875 94-95
+  s_d4ae8401d916e3::t_b47d9226c5a775 57
+  s_d4ae8401d916e3::t_aa36ebe1fee3b9 85
+  s_d4ae8401d916e3::t_8faf8992f53089 30-31,33,126
+  s_d4ae8401d916e3::t_7f85126b3091db 1-17,19-29,32,34,37-39,42-56,58-59,62-84,86-89,92-93,98-110,113-125,127-136,138-142
+  s_170ca607711585::t_1c5a24a16cb2d5 18,35-36,40-41,60-61,90-91,96-97,111-112,137,143
+components/scene.ts
+  s_d4ae8401d916e3::t_8faf8992f53089 167,191,241,249
+  s_d4ae8401d916e3::t_791d6c96738875 26-29,33,44,187,234,289,329,360
+  s_d4ae8401d916e3::t_616117b2e58c91 52
+  s_d4ae8401d916e3::t_b47d9226c5a775 39,43,364,368
+  s_d4ae8401d916e3::t_aa36ebe1fee3b9 30,243,340
+  s_d4ae8401d916e3::t_7f85126b3091db 1-25,35-38,40-42,45-47,49-50,54-106,108-166,168-186,188-190,192-233,235-240,242,244-248,250-281,283-288,290-328,330-338,341-359,361-363,365-367,369-403
+  s_d4ae8401d916e3::t_6fb3775f7537a3 31-32,34,48,339
+  s_d4ae8401d916e3::t_ace2635b66d903 51,53,107,282
+app/icon.svg
+  s_d4ae8401d916e3::t_48d4d8bf3998ba 1
+app/globals.css
+  s_d4ae8401d916e3::t_48d4d8bf3998ba 2-5,10,14-16,20-28,32-40,42-43,45-54,56-71,76-85,87-91,93-96,99-101,103-110,114-118,128
+  s_d4ae8401d916e3::t_aa36ebe1fee3b9 30
+  s_d4ae8401d916e3::t_ace2635b66d903 86,97-98,113,120-124
+  s_ceea65c0a22330::t_f3e56a63283ead 7-9,11-13,18,41,75,92
+  s_5aa093456a0772::t_624ac9f5e20443 17,44
+  s_ceea65c0a22330::t_73bd3fc8493e89 111-112,125-126
+  s_d4ae8401d916e3::t_b47d9226c5a775 102
+  s_d4ae8401d916e3::t_791d6c96738875 31
+  s_d4ae8401d916e3::t_3d60ce4c97b17b 72-74,119
+components/chip.tsx
+  s_d4ae8401d916e3::t_48d4d8bf3998ba 1-17
+package.json
+  s_ceea65c0a22330::t_263c5608d2b9d4 19-20,26
+lib/track.ts
+  s_ceea65c0a22330::t_f3e56a63283ead 1-2,6,9
+  s_d4ae8401d916e3::t_48d4d8bf3998ba 3-5,7-8,10-23,25-36
+  s_2a6e87fe70814a::t_c30e15bba16d4f 24,37
+pnpm-lock.yaml
+  s_ceea65c0a22330::t_ee7ce219205c6d 20-22,33-35,42-44,268-270,282-290,309-313,391-393,407-408,551-552,565-577,589-591,681-682
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "71957b7bd5e0453c04dc437b1ad1fbb5b050ae0a",
+  "prompts": {},
+  "sessions": {
+    "s_170ca607711585": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "917b7fdc-5a71-48a9-a6af-9d0f514e5118",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Recep Batuhan Dikmen <rbdikmen@gmail.com>"
+    },
+    "s_2a6e87fe70814a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9a966109-d3ab-4b1f-a74e-1270a04bd9f1",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Recep Batuhan Dikmen <rbdikmen@gmail.com>"
+    },
+    "s_5aa093456a0772": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6f1c1f6f-0f2b-49c4-abda-ab18eadaa727",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Recep Batuhan Dikmen <rbdikmen@gmail.com>"
+    },
+    "s_ceea65c0a22330": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dc220974-b39a-4d1a-a20f-c6dc5ed71fe3",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Recep Batuhan Dikmen <rbdikmen@gmail.com>"
+    },
+    "s_d4ae8401d916e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "91997ea0-1e59-425d-9640-2dcbeb511f3f",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Recep Batuhan Dikmen <rbdikmen@gmail.com>"
+    }
+  }
+}
