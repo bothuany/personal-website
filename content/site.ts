@@ -1,4 +1,4 @@
-// Everything the site says. Sources: public/resume.pdf and Batuhan’s own words. No invented numbers.
+// Everything the site says. Sources: public/resume.pdf and what Batuhan has said about Insilode. No invented numbers.
 
 export const site = {
   name: "Recep Batuhan Dikmen",
@@ -41,8 +41,8 @@ export const insilode = {
 };
 
 export const ascii = {
-  title: "I have a soft spot for ASCII.",
-  text: "Same chip, redrawn live in keyboard characters. It does nothing useful. I just like how it looks.",
+  title: "In the end, it’s all text.",
+  text: "Java, C#, TypeScript, Python, SQL. Everything I build starts as characters on a screen.",
 };
 
 export const contact = { title: "Say hello." };
