@@ -1,31 +1,27 @@
 import type { Metadata, Viewport } from "next";
-import { Archivo, IBM_Plex_Mono } from "next/font/google";
+import { Mona_Sans } from "next/font/google";
 import { site } from "@/content/site";
 import "./globals.css";
 
-// Archivo's width axis does the stretching; latin-ext carries ğ, ş, ı and İ.
-const archivo = Archivo({ subsets: ["latin", "latin-ext"], axes: ["wdth"], style: ["normal", "italic"], variable: "--font-archivo", display: "swap" });
-const plex = IBM_Plex_Mono({ subsets: ["latin", "latin-ext"], weight: ["400", "500"], variable: "--font-plex", display: "swap" });
+// latin-ext carries ğ, ş, ı and İ; the width axis gives headlines their wide cut.
+const mona = Mona_Sans({ subsets: ["latin", "latin-ext"], axes: ["wdth"], variable: "--font", display: "swap" });
 
-const title = "Recep Batuhan Dikmen | RBD";
+const { name: title, description } = site;
+const images = [{ url: "/og.png", width: 1200, height: 630, alt: "A black chip with light leaking from under its lid" }];
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title,
-  description: site.description,
-  openGraph: { title, description: site.description, url: "/", type: "website", images: [{ url: "/og.png", width: 1200, height: 630, alt: "RBD drawn in dots" }] },
-  twitter: { card: "summary_large_image", title, description: site.description, images: ["/og.png"] },
+  description,
+  openGraph: { title, description, url: "/", type: "website", images },
+  twitter: { card: "summary_large_image", title, description, images },
 };
 
-export const viewport: Viewport = { themeColor: "#0b0b0c" };
+export const viewport: Viewport = { themeColor: "#050506", colorScheme: "dark" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${archivo.variable} ${plex.variable}`} suppressHydrationWarning>
-      <head>
-        {/* States that only make sense with motion (the curtain, unlit words) apply only when JS runs. */}
-        <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
-      </head>
+    <html lang="en" className={mona.variable}>
       <body>{children}</body>
     </html>
   );
