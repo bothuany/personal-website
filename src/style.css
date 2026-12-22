@@ -1,0 +1,59 @@
+:root { --edge: clamp(20px, 3.2vw, 52px); --ink: #ece9e4; --red: #c8201a; color-scheme: dark }
+* { box-sizing: border-box }
+html { background: #050505; scrollbar-width: none; scroll-behavior: smooth; -webkit-text-size-adjust: 100% }
+body { margin: 0; color: var(--ink); font: 400 clamp(17px, 1.4vw, 24px)/1.32 "Jost Variable", sans-serif; -webkit-font-smoothing: antialiased; transition: color .7s; -webkit-tap-highlight-color: transparent }
+body.ink { --ink: #1b2130 }
+h1, h2, p { margin: 0; font: inherit }
+a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px }
+::selection { background: var(--red); color: #fff }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+
+canvas { position: fixed; inset: 0; width: 100%; height: 100lvh; display: block; touch-action: pan-y; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none }
+
+.seal, .year, .stops, .sound, .hint, .cap, .cord { position: fixed; z-index: 2 }
+.seal { left: var(--edge); top: var(--edge); width: 40px; height: 40px; display: grid; place-items: center; background: var(--red); color: #fff; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-decoration: none; border-radius: 2px }
+.year { right: calc(var(--edge) + 4px); top: var(--edge); writing-mode: vertical-rl; font-size: clamp(15px, 1.15vw, 20px); letter-spacing: .34em; font-variant-numeric: tabular-nums }
+
+.stops { right: calc(var(--edge) - 6px); top: 50%; translate: 0 -50%; display: grid }
+.stops a { width: 32px; height: 32px; display: grid; place-items: center }
+.stops a::before { content: ""; width: 9px; height: 8px; background: currentColor; clip-path: polygon(50% 0, 100% 100%, 0 100%); opacity: .38; transition: opacity .4s, scale .4s }
+.stops a:hover::before { opacity: .8 }
+.stops a[aria-current]::before { opacity: 1; scale: 1.5 }
+
+.sound { right: var(--edge); bottom: calc(var(--edge) + env(safe-area-inset-bottom)); font-size: 15px; padding: 8px 0 }
+.hint { left: 50%; translate: -50% 0; bottom: calc(var(--edge) + env(safe-area-inset-bottom)); padding: 8px 0; font-size: 15px; white-space: nowrap; opacity: 0; transition: opacity 1s; pointer-events: none }
+.hint.on { opacity: .75 }
+
+.cap { left: var(--edge); bottom: calc(var(--edge) + env(safe-area-inset-bottom)); max-width: 23em; opacity: 0; translate: 0 10px; filter: blur(5px); transition: opacity .7s, translate .9s cubic-bezier(.2, .7, .2, 1), filter .7s; pointer-events: none }
+.cap.on { opacity: 1; translate: 0 0; filter: none; pointer-events: auto; transition-delay: .12s }
+.cap h1, .cap h2 { text-wrap: balance }
+.cap p { margin-top: .45em; font-size: .74em; opacity: .78; text-wrap: balance }
+.cap b { font-weight: 600 }
+.cap.last h2 { font-size: 1.5em; line-height: 1.15 }
+.cap.last p { font-size: .9em; opacity: .92 }
+.links { left: auto; right: var(--edge); bottom: calc(var(--edge) + env(safe-area-inset-bottom) + 44px); display: flex; gap: 1.5em; max-width: none }
+.links a { padding: 8px 0 }
+
+.cord { left: 0; top: 0; width: 132px; height: 132px; margin: -66px 0 0 -66px; transition: opacity .5s }
+.cord span { position: absolute; left: 92px; top: 50%; translate: 0 -50%; font-size: 16px; white-space: nowrap }
+.lit .cord { opacity: 0; pointer-events: none; visibility: hidden }
+
+@media (orientation: portrait) {
+  .cap { right: calc(var(--edge) + 34px); bottom: calc(64px + env(safe-area-inset-bottom)) }
+  .hint { bottom: calc(18px + env(safe-area-inset-bottom)); left: var(--edge); translate: none; font-size: 14px }
+  .sound { bottom: calc(10px + env(safe-area-inset-bottom)); font-size: 14px }
+  .cap.last { top: 88px; bottom: auto }
+  .links { left: var(--edge); right: var(--edge); bottom: calc(60px + env(safe-area-inset-bottom)); justify-content: space-between; gap: 0 }
+  .links, .summit .sound { color: #ece9e4 }
+  .stops { top: 92px; translate: none }
+  .stops a { height: 25px }
+}
+@media (max-width: 900px) and (orientation: landscape) { .hint { display: none } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .cap { translate: none; filter: none } }
+
+/* no WebGL2: the same words, read as a page */
+.plain canvas, .plain .stops, .plain .sound, .plain .hint, .plain .cord, .plain .year { display: none }
+.plain section { height: auto !important }
+.plain .cap { position: static; opacity: 1; translate: none; filter: none; pointer-events: auto; margin: 0 auto; padding: 9vh var(--edge); max-width: 34em }
